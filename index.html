@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои проекты</title>
+  <style>
+    /* Стили для страницы */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+    h1 { margin: 0; }
+    .openbtn {
+      font-size: 20px;
+      cursor: pointer;
+      background-color: #e74c3c;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      position: absolute;
+      left: 20px;
+      top: 20px;
+    }
+    .openbtn:hover { background-color: #c0392b; }
+    .sidebar {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #34495e;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+    }
+    .sidebar a {
+      padding: 8px 8px 8px 32px;
+      text-decoration: none;
+      font-size: 25px;
+      color: white;
+      display: block;
+      transition: 0.3s;
+    }
+    .sidebar a:hover { background-color: #ddd; color: black; }
+    .sidebar .closebtn {
+      position: absolute;
+      top: 0;
+      right: 25px;
+      font-size: 36px;
+      margin-left: 50px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .video-block {
+      text-align: center;
+      margin: 20px 0;
+    }
+    video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .tab-content {
+      display: none;
+      padding-left: 30px;
+      margin-bottom: 10px;
+    }
+    .tab-content a {
+      color: #ecf0f1;
+      text-decoration: none;
+      display: block;
+      padding: 5px 0;
+    }
+    .tab-content a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <button class="openbtn" onclick="openNav()">☰</button>
+  <h1>Мои проекты</h1>
+</header>
+
+<div id="mySidebar" class="sidebar">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+  <a href="javascript:void(0)" onclick="showTab('movies')">Фильмы</a>
+  <a href="javascript:void(0)" onclick="showTab('repair')">Ремонт</a>
+</div>
+
+<div class="container">
+  <div class="video-block">
+    <h2>Выбранное видео</h2>
+    <video id="mainVideo" controls>
+      <source src="https://www.tiktok.com/@user/video/1234567890" type="video/mp4">
+      Ваш браузер не поддерживает видео.
+    </video>
+  </div>
+
+  <div id="movies" class="tab-content">
